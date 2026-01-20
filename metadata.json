@@ -1,0 +1,8 @@
+{
+  "name": "Zeladoria Urbana Digital",
+  "description": "Aplicativo de gestão urbana para cidadãos, equipes de campo e gestores públicos, com mapas em tempo real e controle de SLA.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
